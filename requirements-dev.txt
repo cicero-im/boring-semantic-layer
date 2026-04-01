@@ -148,7 +148,7 @@ pluggy==1.6.0
 ply==3.11 ; sys_platform == 'darwin'
     # via pythran
 pre-commit==4.2.0
-protobuf==5.29.5
+protobuf==5.29.6
     # via
     #   googleapis-common-protos
     #   opentelemetry-proto
