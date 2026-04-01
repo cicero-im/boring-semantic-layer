@@ -256,7 +256,7 @@ tzdata==2025.2
     #   pandas
 urllib3==2.5.0
     # via requests
-virtualenv==20.31.2
+virtualenv==20.36.1
     # via pre-commit
 xorq==0.2.2
     # via boring-semantic-layer
