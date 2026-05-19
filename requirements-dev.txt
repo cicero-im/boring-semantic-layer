@@ -70,7 +70,7 @@ ibis-framework==10.6.0
     # via boring-semantic-layer
 identify==2.6.12
     # via pre-commit
-idna==3.10
+idna==3.15
     # via requests
 importlib-metadata==8.7.0
     # via
