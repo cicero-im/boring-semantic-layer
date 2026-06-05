@@ -154,7 +154,7 @@ protobuf==5.29.5
     #   opentelemetry-proto
 psycopg2-binary==2.9.10
     # via pyiceberg
-pyarrow==20.0.0
+pyarrow==23.0.1
     # via
     #   ibis-framework
     #   xorq
